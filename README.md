@@ -97,11 +97,11 @@ Metadados locais pré-carregados para estes exames:
 | Foundational | CLF-C02 | AWS Certified Cloud Practitioner |
 | Foundational | AIF-C01 | AWS Certified AI Practitioner |
 | Associate | SAA-C03 | AWS Certified Solutions Architect – Associate |
-| Associate | DVA-C02 | AWS Certified Developer – Associate |
+| Associate | DVA-C03 | AWS Certified Developer – Associate |
 | Associate | SOA-C03 | AWS Certified CloudOps Engineer – Associate |
 | Associate | DEA-C01 | AWS Certified Data Engineer – Associate |
 | Associate | MLA-C02 | AWS Certified Machine Learning Engineer – Associate |
-| Professional | SAP-C02 | AWS Certified Solutions Architect – Professional |
+| Professional | SAP-C03 | AWS Certified Solutions Architect – Professional |
 | Professional | DOP-C02 | AWS Certified DevOps Engineer – Professional |
 | Professional | AIP-C01 | AWS Certified Generative AI Developer – Professional |
 | Specialty | ANS-C01 | AWS Certified Advanced Networking – Specialty (aposentadoria em 31/12/2026) |
@@ -416,8 +416,8 @@ Arquivo de saída: `<output-dir>/ExamResults/<CÓDIGO>/<CÓDIGO>_<AAAAMMDD_HHMMS
 | Exames | Limite |
 |---|---|
 | CLF-C02, AIF-C01, AIB-C01 | 700 / 1000 |
-| SAA-C03, DVA-C02, SOA-C03, DEA-C01, MLA-C02 | 720 / 1000 |
-| SAP-C02, DOP-C02, AIP-C01, ANS-C01, SCS-C03 | 750 / 1000 |
+| SAA-C03, DVA-C03, SOA-C03, DEA-C01, MLA-C02 | 720 / 1000 |
+| SAP-C03, DOP-C02, AIP-C01, ANS-C01, SCS-C03 | 750 / 1000 |
 | Todos os outros | 720 / 1000 (padrão AWS) |
 
 ---
@@ -459,10 +459,10 @@ zekai-aws-certifications/
         │       ├── clf-c02.md                     # Mapa de estudo: Cloud Practitioner
         │       ├── dea-c01.md                     # Mapa de estudo: Data Engineer Associate
         │       ├── dop-c02.md                     # Mapa de estudo: DevOps Engineer Professional
-        │       ├── dva-c02.md                     # Mapa de estudo: Developer Associate
+        │       ├── dva-c03.md                     # Mapa de estudo: Developer Associate
         │       ├── mla-c02.md                     # Mapa de estudo: Machine Learning Engineer Associate
         │       ├── saa-c03.md                     # Mapa de estudo: Solutions Architect Associate
-        │       ├── sap-c02.md                     # Mapa de estudo: Solutions Architect Professional
+        │       ├── sap-c03.md                     # Mapa de estudo: Solutions Architect Professional
         │       ├── scs-c03.md                     # Mapa de estudo: Security Specialty
         │       └── soa-c03.md                     # Mapa de estudo: CloudOps Engineer Associate
         └── assets/

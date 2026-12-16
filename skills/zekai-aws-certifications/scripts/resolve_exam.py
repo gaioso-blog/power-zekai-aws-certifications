@@ -38,11 +38,11 @@ EXAMS = {
         "guide_url": "https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-Solutions-Architect-Associate_Exam-Guide.pdf",
         "reference": "references/exams/saa-c03.md",
     },
-    "DVA-C02": {
+    "DVA-C03": {
         "exam_name": "AWS Certified Developer - Associate",
         "level": "Associate",
-        "guide_url": "https://d1.awsstatic.com/training-and-certification/docs-dev-associate/AWS-Certified-Developer-Associate_Exam-Guide.pdf",
-        "reference": "references/exams/dva-c02.md",
+        "guide_url": "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03.html",
+        "reference": "references/exams/dva-c03.md",
     },
     "SOA-C03": {
         "exam_name": "AWS Certified CloudOps Engineer - Associate",
@@ -63,11 +63,11 @@ EXAMS = {
         "reference": "references/exams/mla-c02.md",
         "availability_notice": "MLA-C02 is in beta, English only, until general availability on January 14, 2027. At general availability it is offered in all supported languages and MLA-C01 is retired in every language.",
     },
-    "SAP-C02": {
+    "SAP-C03": {
         "exam_name": "AWS Certified Solutions Architect - Professional",
         "level": "Professional",
-        "guide_url": "https://d1.awsstatic.com/training-and-certification/docs-sa-pro/AWS-Certified-Solutions-Architect-Professional_Exam-Guide.pdf",
-        "reference": "references/exams/sap-c02.md",
+        "guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.html",
+        "reference": "references/exams/sap-c03.md",
     },
     "DOP-C02": {
         "exam_name": "AWS Certified DevOps Engineer - Professional",
@@ -108,10 +108,12 @@ RETIRED = {
     "MLS-C01": "AWS Certified Machine Learning - Specialty is retired and no longer offered.",
     "SAA-C02": "Superseded by SAA-C03.",
     "CLF-C01": "Superseded by CLF-C02.",
-    "DVA-C01": "Superseded by DVA-C02.",
+    "DVA-C01": "Superseded by DVA-C02, which was itself superseded by DVA-C03.",
+    "DVA-C02": "Retired November 30, 2026. Superseded by DVA-C03 (AWS Certified Developer - Associate), in use beginning December 1, 2026, which added AI-assisted development, AI service security (Task 2.3) and containers.",
     "SOA-C01": "Superseded by SOA-C03 (AWS Certified CloudOps Engineer - Associate).",
     "SOA-C02": "Retired September 29, 2025. Superseded by SOA-C03 (AWS Certified CloudOps Engineer - Associate), which added containers to scope.",
-    "SAP-C01": "Superseded by SAP-C02.",
+    "SAP-C01": "Superseded by SAP-C02, which was itself superseded by SAP-C03.",
+    "SAP-C02": "Retired November 16, 2026. Superseded by SAP-C03 (AWS Certified Solutions Architect - Professional), in use beginning November 17, 2026, which moved to five domains and added generative AI, agentic architectures and post-quantum cryptography.",
     "DOP-C01": "Superseded by DOP-C02.",
     "SCS-C01": "Superseded by SCS-C02, which was itself superseded by SCS-C03.",
     "SCS-C02": "Retired December 1, 2025. Superseded by SCS-C03 (AWS Certified Security - Specialty), in use beginning December 2, 2025, which restructured the domains and added generative AI security.",

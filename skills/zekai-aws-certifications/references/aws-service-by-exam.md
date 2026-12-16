@@ -17,11 +17,11 @@ The `reference` field in that JSON output is the file to read.
 | AIF-C01 | `references/exams/aif-c01.md` |
 | AIB-C01 | `references/exams/aib-c01.md` |
 | SAA-C03 | `references/exams/saa-c03.md` |
-| DVA-C02 | `references/exams/dva-c02.md` |
+| DVA-C03 | `references/exams/dva-c03.md` |
 | SOA-C03 | `references/exams/soa-c03.md` |
 | DEA-C01 | `references/exams/dea-c01.md` |
 | MLA-C02 | `references/exams/mla-c02.md` |
-| SAP-C02 | `references/exams/sap-c02.md` |
+| SAP-C03 | `references/exams/sap-c03.md` |
 | DOP-C02 | `references/exams/dop-c02.md` |
 | AIP-C01 | `references/exams/aip-c01.md` |
 | ANS-C01 | `references/exams/ans-c01.md` |
