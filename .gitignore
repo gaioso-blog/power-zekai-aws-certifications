@@ -5,3 +5,11 @@ __pycache__/
 # Type checker cache
 .mypy_cache/
 .DS_Store
+
+# Test tooling
+.pytest_cache/
+.hypothesis/
+.venv/
+.kiro/
+requirements-dev.txt
+tests/
