@@ -3,6 +3,11 @@
 > Helper study map. The official exam guide is always the primary source of truth.
 > Never claim a service is in scope unless the guide supports it.
 
+> **Version note.** ANS-C01 is being retired with no successor. The last day to take the
+> exam is December 31, 2026. Certifications earned before retirement stay active for the
+> standard three-year period, but AWS will not issue new Advanced Networking - Specialty
+> certifications after that date.
+
 ## Main focus
 
 Advanced AWS networking, hybrid connectivity, routing, DNS, network security, and troubleshooting.

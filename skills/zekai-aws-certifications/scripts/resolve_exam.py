@@ -61,6 +61,7 @@ EXAMS = {
         "level": "Associate",
         "guide_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/machine-learning-engineer-associate-02.html",
         "reference": "references/exams/mla-c02.md",
+        "availability_notice": "MLA-C02 is in beta, English only, until general availability on January 14, 2027. At general availability it is offered in all supported languages and MLA-C01 is retired in every language.",
     },
     "SAP-C02": {
         "exam_name": "AWS Certified Solutions Architect - Professional",
@@ -91,6 +92,7 @@ EXAMS = {
         "level": "Specialty",
         "guide_url": "https://d1.awsstatic.com/training-and-certification/docs-advnetworking-spec/AWS-Certified-Advanced-Networking-Specialty_Exam-Guide.pdf",
         "reference": "references/exams/ans-c01.md",
+        "availability_notice": "This exam is being retired. The last day to take ANS-C01 is December 31, 2026. AWS will not issue new AWS Certified Advanced Networking - Specialty certifications after that date; certifications earned before retirement stay active for the standard three-year period.",
     },
     "SCS-C03": {
         "exam_name": "AWS Certified Security - Specialty",
@@ -113,7 +115,7 @@ RETIRED = {
     "DOP-C01": "Superseded by DOP-C02.",
     "SCS-C01": "Superseded by SCS-C02, which was itself superseded by SCS-C03.",
     "SCS-C02": "Retired December 1, 2025. Superseded by SCS-C03 (AWS Certified Security - Specialty), in use beginning December 2, 2025, which restructured the domains and added generative AI security.",
-    "MLA-C01": "Retired September 28, 2026. Superseded by MLA-C02 (AWS Certified Machine Learning Engineer - Associate), in use beginning September 29, 2026, which added foundation models, RAG and agents.",
+    "MLA-C01": "No longer offered in English since September 28, 2026; remains available in Japanese, Korean and Simplified Chinese until January 14, 2027, when MLA-C02 reaches general availability. Superseded by MLA-C02 (AWS Certified Machine Learning Engineer - Associate), which added foundation models, RAG and agents. This skill targets MLA-C02.",
 }
 
 # Frequently confused pairs the agent must never conflate.

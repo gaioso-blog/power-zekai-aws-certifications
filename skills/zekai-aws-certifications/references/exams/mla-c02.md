@@ -3,8 +3,11 @@
 > Helper study map. The official exam guide is always the primary source of truth.
 > Never claim a service is in scope unless the guide supports it.
 >
-> **Version note.** MLA-C02 replaced MLA-C01, which was in use until September 28, 2026;
-> MLA-C02 is in use beginning September 29, 2026. Do not mix content between versions.
+> **Version note.** MLA-C02 is in beta in English only beginning September 29, 2026.
+> MLA-C01 was available in English until September 28, 2026, and remains available in
+> Japanese, Korean and Simplified Chinese until general availability. MLA-C02 reaches
+> general availability in all languages on January 14, 2027, when MLA-C01 is retired in
+> all languages. Do not mix content between versions.
 > MLA-C02 adds foundation models (FMs), RAG, agents and AI-specific operations to the
 > traditional ML scope.
 

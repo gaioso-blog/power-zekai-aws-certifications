@@ -65,7 +65,7 @@ python3 scripts/resolve_exam.py <code-as-typed>
 
 The script only trims whitespace and normalizes case; it never repairs a code. Branch on `status`:
 
-- `local_catalog_match` — use its enriched metadata, then verify it against the live guide.
+- `local_catalog_match` — use its enriched metadata, then verify it against the live guide. If the payload includes `availability_notice`, tell the user the notice (translated per Core rule 1) before generating content, then continue normally.
 - `needs_online_verification` — this may be a newly launched exam. Search the official index for the **exact code**. If found, derive all metadata from its guide and proceed without a local study map. If absent, ask the user to check the code; do not suggest a lookalike.
 - `known_retired` — explain `detail` and stop.
 - `malformed` — ask the user to check the exact code. Never autocorrect (especially AIF-C01 vs AIP-C01 vs AIB-C01).

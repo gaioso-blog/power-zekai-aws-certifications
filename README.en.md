@@ -102,7 +102,7 @@ Local metadata is pre-loaded for these exams:
 | Professional | SAP-C02 | AWS Certified Solutions Architect – Professional |
 | Professional | DOP-C02 | AWS Certified DevOps Engineer – Professional |
 | Professional | AIP-C01 | AWS Certified Generative AI Developer – Professional |
-| Specialty | ANS-C01 | AWS Certified Advanced Networking – Specialty |
+| Specialty | ANS-C01 | AWS Certified Advanced Networking – Specialty (retires December 31, 2026) |
 | Specialty | SCS-C03 | AWS Certified Security – Specialty |
 
 Any exam code not in this list is verified against the live official index automatically.
